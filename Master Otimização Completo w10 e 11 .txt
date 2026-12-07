@@ -3,17 +3,6 @@
 # Necessario copiar o script completo e colar no terminal do powershell com privilégios de administrador
 # ============================================
 
-# Verifica privilégios de administrador
-if (-not ([Security.Principal.WindowsPrincipal]
-[Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole(
-[Security.Principal.WindowsBuiltInRole]::Administrator)) {
-
-    Write-Host "Execute o PowerShell como ADMINISTRADOR!" -ForegroundColor Red
-    pause
-    exit
-}
-
-Clear-Host
 Write-Host "=====================================" -ForegroundColor Cyan
 Write-Host " INICIANDO OTIMIZACAO DO WINDOWS "
 Write-Host "=====================================" -ForegroundColor Cyan
